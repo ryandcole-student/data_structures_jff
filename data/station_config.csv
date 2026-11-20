@@ -1,0 +1,6 @@
+station,capacity,category,alternate,service_ticks
+A,5,MAIL,NONE,3
+B,12,SMALL_PASSENGER,A,5
+C,10,GOVERNMENT,B,4
+D,9,LARGE_PASSENGER,NONE,6
+E,6,VIP,D,7
