@@ -74,6 +74,8 @@ if errorlevel 1 (
     exit /b 1
 )
 
+copy data build
+
 :: Cleanup
 del manifest.txt
 

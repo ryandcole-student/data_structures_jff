@@ -1,5 +1,5 @@
 @echo off
 cls
 cd build
-java Demo
+java Main
 pause
