@@ -4,6 +4,7 @@ Note. If none if these commands work then you probably don’t have the **Java D
 
 # Requirements
 
+### What we were given
 First, we were given a set of scaffolding class. By my analysis, the following two were the most important, since they were used in the Demo class, so we must first document the behavior to confirm exactly what these classes do, and what we are expected to do with them.
 
 #### Aircraft Arrival Generator
@@ -24,9 +25,18 @@ The `ArrivalProcessingStation` is a station that processes Aircrafts for a certa
 - `getCurrentAircraftId()` gives the id of the current airplane at the station.
 
 ### What we must do
+- Implement a bounded Queue. This class is to be called `ArrivalHoldingQueue` and should have custom FIFO: `enqueue`, `dequeue`, `isEmpty`, `isFull`, `size`, `capacity` ; It should not overwrite on full.
+- Create a CSV Reader and Validator. It should parse files, validate schemas and report precise errors.
+- 
 
 
 # Assumptions
+
+A few things were unclear in the project description, so we had to make some assumptions. Firstly, the project scenario stated that there were five routing queues. However, later it implies this information can be determined from the file anyway. When designing the algorithm, we took the simple assumption that there were five routing queues, however, later when designing the program, we decided it would be better to let the file determine this for us, as this will make our program solution work more generally. 
+
+We have also assumed that the creation of test would best be accomplished by creating additional csv files, though this was not specified. Because the only way to input is either by the csv file or manually writing out the testing logic in code (which takes a lot longer). Additionally, we are not supposed to edit the csv files that were supplied. So we went ahead and created several csv test files and a main menu to select which to run. 
+
+
 
 
 # UML Diagrams
@@ -446,3 +456,8 @@ return bestInterval
 # CSV Schemas
 
 
+# Test
+
+### ideas
+- show that the queue does not overwrite on full
+- show that airplane ids are unique (hold on implement this!)
